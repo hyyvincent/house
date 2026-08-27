@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>改善置换｜2026—2029 长期决策时间轴</title>
+<!--
+  规划假设（2026-08-27）
+  1. 自住三房租约：2026-09-01 至 2028-08-31，7,000 元/月。
+  2. 锦绣江南：10月底前争取心仪价成交；否则转为出租至2027年中后再出售。
+  3. 小学区房：2027年中挂牌，预计280万元成交；贷款余额按128.5万元估算。
+  4. 两套房出售后再买改善房；月供能力按22,000元、30年组合贷估算，可贷约532万元。
+  5. 大房净到账 = 成交价×99%－旧贷款270万－税费预留12万。
+  6. 本页用于家庭规划，办理时间、税费、贷款额度以届时银行和交易中心为准。
+-->
+<style>
+:root{
+  --ink:#14211c;--muted:#68716d;--paper:#f4f1e9;--card:#fffdf7;--line:#d9d3c6;
+  --green:#1f6650;--green2:#dcebe3;--gold:#b68638;--gold2:#f2e7d1;--red:#a34a3f;
+  --blue:#365c72;--shadow:0 18px 55px rgba(42,47,42,.10)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Avenir Next","PingFang SC","Noto Sans CJK SC",sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.42;background-image:linear-gradient(rgba(31,102,80,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(31,102,80,.025) 1px,transparent 1px);background-size:28px 28px}
+.page{width:min(1540px,calc(100% - 32px));margin:0 auto;padding:28px 0 54px;position:relative}
+header{display:grid;grid-template-columns:1fr auto;gap:28px;align-items:end;border-bottom:1px solid var(--line);padding:10px 4px 22px}
+.kicker{font-size:11px;letter-spacing:.2em;color:var(--green);font-weight:700}.title{font-family:"Songti SC","STSong",serif;font-size:clamp(32px,4vw,58px);font-weight:600;line-height:1.05;margin:12px 0 8px}.sub{font-size:15px;color:var(--muted);max-width:820px;line-height:1.7}
+.status{text-align:right;padding-bottom:4px}.status label{display:block;font-size:11px;letter-spacing:.12em;color:var(--muted)}.status strong{display:block;font-family:"Songti SC","STSong",serif;font-size:28px;color:var(--green);margin:5px 0}.status span{font-size:12px;color:var(--muted)}
+.controls{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;margin:20px 0}.switch{display:flex;border:1px solid var(--line);background:rgba(255,253,247,.7);padding:4px}.switch button{border:0;background:transparent;padding:11px 18px;color:var(--muted);font-weight:700;cursor:pointer}.switch button.active{background:var(--ink);color:white}
+.inputs{display:flex;justify-content:flex-end;gap:16px;flex-wrap:wrap}.input{display:flex;align-items:center;gap:9px;font-size:12px;color:var(--muted)}.input b{color:var(--ink);min-width:54px}.input input{accent-color:var(--green);width:110px}
+.metrics{display:grid;grid-template-columns:repeat(5,1fr);background:var(--ink);color:white;box-shadow:var(--shadow)}.metric{padding:20px;border-right:1px solid rgba(255,255,255,.12);min-height:112px}.metric:last-child{border-right:0}.metric label{font-size:11px;letter-spacing:.08em;color:#b7c3be}.metric strong{display:block;font:600 29px/1.1 "Songti SC","STSong",serif;margin:9px 0 5px}.metric p{margin:0;color:#b7c3be;font-size:11px;line-height:1.45}
+.board{margin-top:22px;background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow)}.board-head{padding:18px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;align-items:center}.board-head b{font:600 20px "Songti SC","STSong",serif}.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:11px;color:var(--muted)}.legend i{display:inline-block;width:18px;height:4px;margin:0 6px 2px 0}.l-sale{background:var(--green)}.l-rent{background:var(--blue)}.l-buy{background:var(--gold)}
+.timeline{padding:0 20px 22px;overflow-x:auto}.years{min-width:1050px;display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}.year{padding:15px 12px 11px;border-right:1px solid var(--line);font:600 18px "Songti SC","STSong",serif}.year:first-child{padding-left:0}.year:last-child{border-right:0}.year small{display:block;font:11px "Avenir Next","PingFang SC",sans-serif;color:var(--muted);margin-top:4px}
+.lane{min-width:1050px;display:grid;grid-template-columns:repeat(4,1fr);position:relative;border-bottom:1px solid var(--line);min-height:178px}.lane:last-child{border-bottom:0}.lane:before{content:"";position:absolute;left:0;right:0;top:74px;height:2px;background:var(--line)}.yearcell{position:relative;border-right:1px solid var(--line);padding:0 10px}.yearcell:last-child{border-right:0}.lane-name{position:absolute;left:0;top:16px;font-weight:800;font-size:13px;z-index:2}.lane-name small{font-weight:400;color:var(--muted);margin-left:7px}.event{position:absolute;top:62px;transform:translateX(-50%);width:12px;height:12px;border-radius:50%;background:var(--green);border:3px solid var(--card);box-shadow:0 0 0 2px var(--green);z-index:2}.event.rent{background:var(--blue);box-shadow:0 0 0 2px var(--blue)}.event.buy{background:var(--gold);box-shadow:0 0 0 2px var(--gold)}.event.risk{background:var(--red);box-shadow:0 0 0 2px var(--red)}
+.event .tag{position:absolute;left:50%;top:18px;transform:translateX(-50%);width:150px;text-align:center;font-size:11px;line-height:1.38}.event .tag b{display:block;color:var(--ink);font-size:12px}.event .tag span{color:var(--muted)}.event.above .tag{top:auto;bottom:18px}.segment{position:absolute;top:70px;height:8px;background:var(--green2);border:1px solid rgba(31,102,80,.32);z-index:1}.segment.rent{background:#dbe6eb;border-color:rgba(54,92,114,.35)}.segment.buy{background:var(--gold2);border-color:rgba(182,134,56,.35)}
+.decision{display:grid;grid-template-columns:1.12fr .88fr;gap:18px;margin-top:22px}.panel{background:var(--card);border:1px solid var(--line);padding:22px;box-shadow:0 10px 30px rgba(42,47,42,.06)}.panel h2{font:600 22px "Songti SC","STSong",serif;margin:0 0 15px}.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid var(--line)}.step{padding:15px 12px 14px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.6}.step:nth-child(odd){border-right:1px solid var(--line);padding-right:18px}.step:nth-child(even){padding-left:18px}.step b{display:block;font-size:11px;letter-spacing:.08em;color:var(--green);margin-bottom:4px}
+.cash-row{display:grid;grid-template-columns:1fr auto;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);align-items:baseline}.cash-row:last-child{border-bottom:0}.cash-row b{font-size:13px}.cash-row strong{font:600 22px "Songti SC","STSong",serif;color:var(--green)}.cash-row em{grid-column:1/-1;font-style:normal;font-size:11px;color:var(--muted)}
+.range{margin-top:18px;background:var(--ink);color:white;padding:22px;display:grid;grid-template-columns:1fr repeat(3,auto);gap:20px;align-items:center}.range h2{font:600 22px "Songti SC","STSong",serif;margin:0}.range p{margin:6px 0 0;color:#b7c3be;font-size:12px}.price{text-align:right;min-width:150px}.price label{display:block;font-size:10px;color:#b7c3be;letter-spacing:.08em}.price strong{font:600 25px "Songti SC","STSong",serif}.price.main strong{color:#e9c681}
+.riskbox{margin-top:18px;display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line);background:var(--card)}.riskitem{padding:18px;border-right:1px solid var(--line)}.riskitem:last-child{border-right:0}.riskitem b{display:block;font-size:13px;margin-bottom:7px}.riskitem p{font-size:11px;line-height:1.55;color:var(--muted);margin:0}
+.note{margin-top:18px;border-left:4px solid var(--gold);background:var(--gold2);padding:14px 18px;font-size:12px;line-height:1.65}.note b{color:#77551e}
+footer{padding:18px 2px 0;color:var(--muted);font-size:10px;line-height:1.6}
+@media(max-width:980px){header{grid-template-columns:1fr}.status{text-align:left}.controls{grid-template-columns:1fr}.inputs{justify-content:flex-start}.metrics{grid-template-columns:repeat(2,1fr)}.metric{border-bottom:1px solid rgba(255,255,255,.12)}.decision{grid-template-columns:1fr}.riskbox{grid-template-columns:1fr 1fr}.riskitem{border-bottom:1px solid var(--line)}.range{grid-template-columns:1fr 1fr}.price{text-align:left}}
+@media(max-width:620px){.page{width:min(100% - 18px,1540px)}.metrics{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.step:nth-child(odd){border-right:0}.step:nth-child(even){padding-left:0}.riskbox{grid-template-columns:1fr}.range{grid-template-columns:1fr}.inputs{display:grid}.input input{width:145px}}
+</style>
+</head>
+<body>
+<main class="page">
+  <header>
+    <div><div class="kicker">IMPROVEMENT PLAN · 2026—2029</div><h1 class="title">先卖旧，后择优</h1><div class="sub">居住已经由两年三房租约解决；停止追逐单次开盘，把卖房价格、现金安全和品质住宅选择权放在同一条长期时间轴上。</div></div>
+    <div class="status"><label>当前策略</label><strong id="statusTitle">10月底前争取成交</strong><span id="statusSub">不为任何新盘压低旧房售价</span></div>
+  </header>
+
+  <section class="controls">
+    <div class="switch" id="switcher"><button class="active" data-mode="sold">情景 A｜10月底前卖出</button><button data-mode="lease">情景 B｜10月底未卖出</button></div>
+    <div class="inputs">
+      <label class="input">大房成交价 <input id="salePrice" type="range" min="760" max="840" step="10" value="800"><b id="saleOut">800万</b></label>
+      <label class="input">大房出租月租 <input id="oldRent" type="range" min="11000" max="16000" step="500" value="13000"><b id="rentOut">1.30万</b></label>
+      <label class="input">未来总月供 <input id="mortgage" type="range" min="15000" max="24000" step="1000" value="22000"><b id="mortgageOut">2.20万</b></label>
+    </div>
+  </section>
+
+  <section class="metrics">
+    <div class="metric"><label>自住三房租约</label><strong>7,000元/月</strong><p>2026.09.01—2028.08.31；完整两年租金16.8万元。</p></div>
+    <div class="metric"><label>大房预计净到账</label><strong id="bigNet">510.0万</strong><p>扣旧贷270万、中介费1%、税费预留12万。</p></div>
+    <div class="metric"><label>两套房预计现金</label><strong id="allCash">655.9万</strong><p>小房按280万出售、净到账约145.9万。</p></div>
+    <div class="metric"><label>未来贷款能力</label><strong id="loanPower">约532万</strong><p>按30年、200万公积金＋商业组合贷估算。</p></div>
+    <div class="metric"><label>建议主战总价</label><strong id="mainBudget">1,030—1,100万</strong><p>另保留75万用于安全垫与交易费用。</p></div>
+  </section>
+
+  <section class="board">
+    <div class="board-head"><b id="boardTitle">情景 A｜2026年10月底前按心仪价格成交</b><div class="legend"><span><i class="l-sale"></i>出售/回款</span><span><i class="l-rent"></i>租住/出租</span><span><i class="l-buy"></i>择房/购买</span></div></div>
+    <div class="timeline">
+      <div class="years"><div class="year">2026<small>启动与验证</small></div><div class="year">2027<small>归集两套现金</small></div><div class="year">2028<small>品质住宅选择窗口</small></div><div class="year">2029<small>不买也可继续等待</small></div></div>
+      <div class="lane" id="homeLane"></div>
+      <div class="lane" id="assetLane"></div>
+      <div class="lane" id="buyLane"></div>
+    </div>
+  </section>
+
+  <section class="decision">
+    <div class="panel"><h2 id="actionTitle">情景 A 的执行节奏</h2><div class="steps" id="steps"></div></div>
+    <div class="panel"><h2>出售后的现金结构</h2>
+      <div class="cash-row"><b>锦绣江南净到账</b><strong id="bigNet2">510.0万</strong><em>成交价×99%－旧贷270万－税费预留12万</em></div>
+      <div class="cash-row"><b>小学区房净到账</b><strong>约145.9万</strong><em>280万－预计贷款128.5万－中介及个税预留5.6万</em></div>
+      <div class="cash-row"><b>两套房现金合计</b><strong id="allCash2">655.9万</strong><em>不包含未来工资结余，也不计算资金管理收益</em></div>
+      <div class="cash-row"><b>保留安全垫与费用后首付</b><strong id="downPay">580.9万</strong><em>默认保留75万；车位和较大装修应另行扣除</em></div>
+    </div>
+  </section>
+
+  <section class="range">
+    <div><h2>2027年底购房能力</h2><p>房价口径不含另购车位和大规模装修；优先选择可较快入住的现房或二手房。</p></div>
+    <div class="price"><label>稳健区间</label><strong id="safeRange">980—1,030万</strong></div>
+    <div class="price main"><label>主战区间</label><strong id="targetRange">1,030—1,100万</strong></div>
+    <div class="price"><label>数学上限</label><strong id="maxPrice">约1,113万</strong></div>
+  </section>
+
+  <section class="riskbox">
+    <div class="riskitem"><b>价格错配</b><p>大房卖出后目标品质房可能上涨；资金到账后把重点购买窗口控制在6—12个月，而不是无限等待。</p></div>
+    <div class="riskitem"><b>户口与学区</b><p>小房出售前先向派出所和学校确认迁户、社区公共户及现有学籍安排，并把迁出期限写入合同。</p></div>
+    <div class="riskitem"><b>租约衔接</b><p>当前租约至2028年8月底。提前购房要核对退租责任；购买期房则可能继续承担租金。</p></div>
+    <div class="riskitem"><b>贷款政策变化</b><p>532万元是按当前利率和额度估算；2027年应重新做银行预审，不能把政策最高额视为承诺额度。</p></div>
+  </section>
+
+  <div class="note" id="keyNote"><b>这条路线的核心：</b>2026年只验证锦绣江南能否在合理价格成交；2027年归集两套房现金；2027年底至2029年只在房屋真正满足三房以上、品质社区、宽车位和目标生活圈时买入。</div>
+  <footer>家庭规划口径：当前税后现金收入2.5万元；现有两套房总月供约2.178万元，其中公积金冲还约0.868万元，工资现金支出约1.310万元。小房2027年中贷款余额按128.5万元估算。未来贷款按30年、组合贷及当前附近利率估算；实际贷款、税费、户口和交易日期以2027年银行、税务、公安及交易中心确认结果为准。</footer>
+</main>
+<script>
+const state={mode:'sold',sale:800,rent:13000,mortgage:22000};
+const plans={
+ sold:{title:'10月底前争取成交',sub:'不为任何新盘压低旧房售价',board:'情景 A｜2026年10月底前按心仪价格成交',action:'情景 A 的执行节奏',note:'大房按合理价格成交后，先解除高额旧贷；2027年中再卖小房。两笔资金都到账以后，把2027年底至2029年作为品质住宅选择窗口。',steps:[['现在—10月底','空置展示、集中出售；目标800万以上，780—800万结合市场有效报价判断。'],['成交后6—10周','完成贷款审批、旧贷结清、过户和资金释放，不把签约日当成到账日。'],['2027年中','小房满二后挂牌出售；先处理户口、学籍及买卖合同迁户约定。'],['2027年底以后','两套资金归集后选择改善房；总月供目标2.2万，不因租约或单次开盘仓促购买。']]},
+ lease:{title:'10月底未卖出则转租',sub:'停止长期空置，2027年中重新销售',board:'情景 B｜10月底未成交，出租至2027年中',action:'情景 B 的执行节奏',note:'若10月底市场最高有效报价仍低于心理区间，就暂停高频出售，把锦绣江南转为短租至2027年中；租约结束后与小房同期或错峰出售。购房窗口顺延至2028—2029年。',steps:[['10月底复盘','若最高有效报价仍明显低于心理价，不继续长期空置，也不连续小幅降价。'],['2026年11月—2027年中','大房按短租思路出租；合同明确期限、合理带看及到期交还安排。'],['2027年中—年底','大房租约结束后重新出售，小房满二后挂牌；避免两套同时低价急售。'],['2028—2029年','资金全部到账后再买；期间持续租住三房，观察新房、次新房和交付后二手房。']]}
+};
+const f=n=>Number(n).toFixed(1);
+function cell(label,events=[],segments=[]){return `<div class="yearcell">${label?`<div class="lane-name">${label}</div>`:''}${segments.map(s=>`<div class="segment ${s.kind||''}" style="left:${s.left}%;width:${s.width}%"></div>`).join('')}${events.map(e=>`<div class="event ${e.kind||''} ${e.above?'above':''}" style="left:${e.left}%"><div class="tag"><b>${e.date}</b><span>${e.text}</span></div></div>`).join('')}</div>`}
+function renderTimeline(){
+ const sold=state.mode==='sold';
+ document.getElementById('homeLane').innerHTML=
+  cell('家庭居住 <small>三房租约</small>',[{left:6,date:'9月1日',text:'7,000元/月起租',kind:'rent'}],[{left:6,width:94,kind:'rent'}])+
+  cell('',[],[{left:0,width:100,kind:'rent'}])+cell('',[{left:66,date:'8月31日',text:'两年租约到期',kind:'rent',above:true}],[{left:0,width:66,kind:'rent'}])+cell('',[],[]);
+ document.getElementById('assetLane').innerHTML=sold?
+  cell('旧房处置 <small>先卖后买</small>',[{left:7,date:'8月下旬',text:'锦绣江南挂牌'},{left:72,date:'10月底前',text:'达到合理价格签约',above:true},{left:92,date:'12月前后',text:'预计资金到账'}],[{left:7,width:65}])+
+  cell('',[{left:47,date:'6月',text:'小房满二后挂牌',above:true},{left:68,date:'8月前后',text:'预计小房资金到账'}],[{left:47,width:21}])+cell('',[])+cell('',[]):
+  cell('旧房处置 <small>租售切换</small>',[{left:7,date:'8月下旬',text:'锦绣江南挂牌'},{left:72,date:'10月31日',text:'价格未达预期',kind:'risk',above:true},{left:82,date:'11月',text:'转为短租',kind:'rent'}],[{left:7,width:65},{left:82,width:18,kind:'rent'}])+
+  cell('',[{left:52,date:'6—7月',text:'结束短租，两套房挂牌'},{left:88,date:'年底前后',text:'争取资金全部到账',above:true}],[{left:0,width:46,kind:'rent'},{left:52,width:36}])+cell('',[])+cell('',[]);
+ document.getElementById('buyLane').innerHTML=
+  cell('改善房选择 <small>持续跟踪</small>',[{left:7,date:'从现在开始',text:'建立目标小区与成交库',kind:'buy'}],[{left:7,width:93,kind:'buy'}])+
+  cell('',[{left:sold?70:90,date:sold?'年底':'年底前后',text:sold?'两套现金归集':'等待两套资金到账',kind:'buy',above:true}],[{left:0,width:100,kind:'buy'}])+
+  cell('',[{left:20,date:'重点窗口',text:'新房、次新、品质二手同时比较',kind:'buy'},{left:66,date:'租约到期',text:'可入住或续租等待',kind:'buy',above:true}],[{left:0,width:100,kind:'buy'}])+
+  cell('',[{left:35,date:'不设最后期限',text:'只有真正改善才买',kind:'buy'}],[{left:0,width:60,kind:'buy'}]);
+}
+function loanFromPayment(pay){
+ const pfRate=.02525/12,comRate=.0305/12,n=360;
+ const factor=r=>r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);
+ const pf=200, pfPay=pf*10000*factor(pfRate);
+ return 200+Math.max(0,pay-pfPay)/factor(comRate)/10000;
+}
+function render(){
+ const p=plans[state.mode],big=.99*state.sale-282,small=145.9,total=big+small,down=total-75,loan=loanFromPayment(state.mortgage),max=down+loan;
+ document.getElementById('statusTitle').textContent=p.title;document.getElementById('statusSub').textContent=state.mode==='lease'?`按8个月估算毛租金约${(state.rent*8/10000).toFixed(1)}万`:p.sub;document.getElementById('boardTitle').textContent=p.board;document.getElementById('actionTitle').textContent=p.action;
+ document.getElementById('saleOut').textContent=state.sale+'万';document.getElementById('rentOut').textContent=(state.rent/10000).toFixed(2)+'万';document.getElementById('mortgageOut').textContent=(state.mortgage/10000).toFixed(2)+'万';
+ ['bigNet','bigNet2'].forEach(id=>document.getElementById(id).textContent=f(big)+'万');['allCash','allCash2'].forEach(id=>document.getElementById(id).textContent=f(total)+'万');document.getElementById('downPay').textContent=f(down)+'万';document.getElementById('loanPower').textContent='约'+Math.round(loan)+'万';
+ const mainLow=Math.round((max-110)/10)*10,mainHigh=Math.round((max-30)/10)*10,safeLow=Math.round((max-160)/10)*10,safeHigh=Math.round((max-90)/10)*10;
+ document.getElementById('mainBudget').textContent=`${mainLow.toLocaleString()}—${mainHigh.toLocaleString()}万`;document.getElementById('safeRange').textContent=`${safeLow.toLocaleString()}—${safeHigh.toLocaleString()}万`;document.getElementById('targetRange').textContent=`${mainLow.toLocaleString()}—${mainHigh.toLocaleString()}万`;document.getElementById('maxPrice').textContent='约'+Math.round(max).toLocaleString()+'万';
+ document.getElementById('steps').innerHTML=p.steps.map((x,i)=>`<div class="step"><b>0${i+1} · ${x[0]}</b>${x[1]}</div>`).join('');document.getElementById('keyNote').innerHTML=`<b>这条路线的核心：</b>${p.note}`;
+ renderTimeline();
+}
+document.querySelectorAll('#switcher button').forEach(b=>b.addEventListener('click',()=>{state.mode=b.dataset.mode;document.querySelectorAll('#switcher button').forEach(x=>x.classList.toggle('active',x===b));render()}));
+[['salePrice','sale'],['oldRent','rent'],['mortgage','mortgage']].forEach(([id,key])=>document.getElementById(id).addEventListener('input',e=>{state[key]=+e.target.value;render()}));
+render();
+</script>
+</body>
+</html>
