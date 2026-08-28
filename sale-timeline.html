@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>锦绣江南｜无新房压力卖房日级计划</title>
+<style>
+:root{--ink:#15211d;--muted:#68736e;--paper:#f4f1ea;--card:#fffdf8;--line:#d9d7cf;--green:#1f6b55;--blue:#346a91;--gold:#b37a22;--red:#a3493f;--shadow:0 14px 40px rgba(31,42,36,.08)}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:radial-gradient(circle at 5% 0,#e1ece5 0,transparent 28%),var(--paper);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}.wrap{max-width:1760px;width:calc(100vw - 24px);margin:auto;padding:34px 12px 60px}h1{font-size:clamp(30px,5vw,58px);line-height:1.06;margin:8px 0 14px;letter-spacing:-2px}.eyebrow{color:var(--green);font-weight:800;letter-spacing:2px}.lead{max-width:900px;color:var(--muted);font-size:17px;line-height:1.8}.hero,.panel{background:rgba(255,253,248,.92);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}.hero{padding:28px}.status{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}.metric{padding:18px;border-radius:18px;background:#f7f6f1}.metric label{display:block;color:var(--muted);font-size:13px}.metric strong{display:block;font-size:25px;margin:7px 0}.metric small{color:var(--muted);line-height:1.5}.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:22px 0}.control{display:grid;gap:6px;color:var(--muted);font-size:13px}.control input{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:10px 12px;font:inherit;color:var(--ink)}.tabs{display:flex;gap:8px;flex-wrap:wrap}.tabs button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:11px 16px;border-radius:999px;font-weight:700;cursor:pointer}.tabs button.active{background:var(--green);color:white;border-color:var(--green)}.panel{margin-top:18px;padding:24px}.panel h2{margin:0 0 6px;font-size:22px}.sub{color:var(--muted);line-height:1.6;margin:0 0 18px}.timeline{display:grid;gap:0}.event{display:grid;grid-template-columns:112px 30px 1fr;min-height:94px}.date{font-weight:800;font-size:14px;padding-top:7px;text-align:right}.axis{position:relative}.axis:before{content:"";position:absolute;left:14px;top:0;bottom:0;width:2px;background:var(--line)}.dot{position:absolute;left:7px;top:8px;width:16px;height:16px;border-radius:50%;background:var(--green);border:4px solid var(--card);box-shadow:0 0 0 2px var(--green)}.event.risk .dot{background:var(--red);box-shadow:0 0 0 2px var(--red)}.event.money .dot{background:var(--gold);box-shadow:0 0 0 2px var(--gold)}.event-card{margin:0 0 12px 10px;padding:14px 16px;border:1px solid var(--line);border-radius:15px;background:white}.event-card b{font-size:16px}.event-card p{margin:6px 0 0;color:var(--muted);line-height:1.55;font-size:14px}.grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px}.notice{padding:18px;border-radius:16px;background:#f0f6f2;border-left:5px solid var(--green);line-height:1.7}.notice.warn{background:#fbf1ed;border-color:var(--red)}.checklist{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.check{padding:12px 14px;border:1px solid var(--line);border-radius:13px;background:#fff}.check b{display:block;margin-bottom:4px}.check small{color:var(--muted);line-height:1.45}.contract{display:grid;gap:10px;counter-reset:item}.clause{display:grid;grid-template-columns:32px 1fr;gap:8px;padding:13px;background:#fff;border:1px solid var(--line);border-radius:13px;line-height:1.55}.clause:before{counter-increment:item;content:counter(item);display:grid;place-items:center;width:25px;height:25px;border-radius:50%;background:var(--ink);color:white;font-weight:800;font-size:12px}footer{margin-top:22px;color:var(--muted);font-size:12px;line-height:1.7}.hide{display:none}@media(max-width:760px){.wrap{padding:22px 6px;width:calc(100vw - 8px)}.hero,.panel{padding:18px;border-radius:18px}.status{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr}.event{grid-template-columns:76px 24px 1fr}.date{font-size:12px}.axis:before{left:11px}.dot{left:4px}.checklist{grid-template-columns:1fr}h1{letter-spacing:-1px}}
+@media print{body{background:white}.wrap{max-width:none;padding:12mm}.controls{display:none}.hero,.panel{box-shadow:none;break-inside:avoid}.event-card{break-inside:avoid}}
+.board{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);overflow:hidden}.board-head{display:flex;justify-content:space-between;gap:18px;align-items:center;padding:18px 22px;border-bottom:1px solid var(--line)}.legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:12px}.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}.legend .sell{background:var(--green)}.legend .bank{background:var(--blue)}.legend .money{background:var(--gold)}.legend .risk{background:var(--red)}.chart-scroll{overflow-x:hidden}.hchart{min-width:0;width:100%}.haxis,.htrack{display:grid;grid-template-columns:155px minmax(0,1fr)}.haxis{background:#f7f6f1;border-bottom:1px solid var(--line)}.haxis-name,.htrack-name{padding:15px;border-right:1px solid var(--line);font-weight:800}.haxis-line{height:64px;position:relative}.tick{position:absolute;top:0;height:100%;border-left:1px solid #dfddd5;padding:9px 6px;color:var(--muted);font-size:11px;white-space:nowrap}.tick.month-start{border-left-color:var(--ink);font-weight:800;color:var(--ink)}.htrack{border-bottom:1px solid var(--line);min-height:340px}.htrack:last-child{border-bottom:0}.htrack-name small{display:block;margin-top:6px;color:var(--muted);font-weight:400;font-size:11px;line-height:1.5}.hrail{position:relative;min-height:340px;background-image:linear-gradient(to right,transparent calc(100% - 1px),#ebe8df 0);background-size:7.45% 100%}.hrail:before{content:"";position:absolute;left:0;right:0;top:170px;height:1px;background:#cbc8be}.hevent{position:absolute;width:132px;transform:translateX(-5px);z-index:2;font-size:11px}.hevent-card{padding:8px 9px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--green);border-radius:0 0 10px 10px;box-shadow:0 5px 15px rgba(27,39,33,.07);line-height:1.35}.hevent.bank .hevent-card{border-top-color:var(--blue)}.hevent.money .hevent-card{border-top-color:var(--gold)}.hevent.risk .hevent-card{border-top-color:var(--red);background:#fff2ef}.hevent-card b{display:block;font-size:12px;margin:3px 0}.hevent-card span{color:var(--muted);font-size:10px}.hevent-card p{color:var(--muted);margin:4px 0 0}.hpin{position:absolute;left:4px;width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px var(--card)}.hevent.bank .hpin{background:var(--blue)}.hevent.money .hpin{background:var(--gold)}.hevent.risk .hpin{background:var(--red)}
+@media(max-width:760px){.board{border-radius:18px}.board-head{align-items:flex-start;flex-direction:column}.hchart{min-width:0;width:100%}.haxis,.htrack{grid-template-columns:96px minmax(0,1fr)}.hevent{width:clamp(108px,11vw,136px)}}
+/* 防遮挡：六层卡片轨道，保留真实日期落点 */
+.htrack,.hrail{min-height:420px}.hrail:before{top:auto;bottom:25px}.hevent{width:clamp(118px,9.2vw,148px);transform:translateX(-50%)}.hevent-card{padding:9px 10px;min-height:92px;line-height:1.4}.hevent-card p{display:block;overflow:visible}.hpin{left:calc(50% - 5px)}
+/* 单页紧凑总览 */
+.wrap{padding-top:12px;padding-bottom:18px}.hero{padding:14px 18px;border-radius:16px}.eyebrow{font-size:10px}.hero h1{font-size:28px;line-height:1.02;letter-spacing:-1px;margin:4px 0 7px}.lead{font-size:12px;line-height:1.45;max-width:none}.status{margin-top:10px;gap:7px}.metric{padding:8px 11px;border-radius:10px}.metric label{font-size:10px}.metric strong{font-size:18px;margin:3px 0}.metric small{font-size:9px}.controls{margin:8px 0;gap:7px}.control{font-size:10px}.control input{padding:6px 8px}.tabs button{padding:7px 10px;font-size:10px}.board{margin-top:8px;border-radius:15px}.board-head{padding:8px 12px}.board-head b{font-size:12px}.board-head .sub,.legend{font-size:9px}.haxis-line{height:42px}.haxis-name,.htrack-name{padding:8px;font-size:11px}.htrack-name small{font-size:9px;margin-top:3px}.tick{padding:5px 3px;font-size:8px}.htrack,.hrail{min-height:180px}.hevent{width:clamp(94px,7.2vw,116px);font-size:9px}.hevent-card{padding:5px 6px;min-height:48px;line-height:1.2}.hevent-card span{font-size:8px}.hevent-card b{font-size:9px;margin:2px 0}.hevent-card p{font-size:8px;margin:2px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.hrail:before{bottom:16px}.hpin{width:7px;height:7px;left:calc(50% - 3px)}.supplement{margin-top:8px;border:1px solid var(--line);border-radius:12px;background:var(--card)}.supplement summary{cursor:pointer;padding:9px 13px;font-size:11px;font-weight:800;color:var(--green)}.supplement>.grid,.supplement>.panel{margin:0 10px 10px}.panel{padding:14px}.panel h2{font-size:17px}.notice,.clause{font-size:11px;padding:9px}.check{padding:8px;font-size:11px}footer{font-size:8px;margin-top:7px;line-height:1.35}
+@media(max-width:760px){.hero h1{font-size:24px}.status{grid-template-columns:1fr 1fr}.legend{display:none}.haxis,.htrack{grid-template-columns:82px minmax(0,1fr)}.hevent{width:92px}}
+</style>
+</head>
+<body><main class="wrap">
+<section class="hero">
+  <div class="eyebrow">SELL FIRST · NO PURCHASE DEADLINE</div>
+  <h1>锦绣江南<br>无新房压力卖房日级计划</h1>
+  <p class="lead">从2026年8月29日搬空开始。目标是把展示和谈判做扎实；成交后优先采用“带押过户”，或在合同中安排足额买方首付款结清旧贷。原则上不自行筹集约270万元还贷资金。</p>
+  <div class="status">
+    <div class="metric"><label>当前理想成交价</label><strong id="priceOut">840万</strong><small>可调整测算</small></div>
+    <div class="metric"><label>旧贷款余额</label><strong>约270万</strong><small>签约前以银行结清试算为准</small></div>
+    <div class="metric"><label>预计卖后净到账</label><strong id="netOut">549.6万</strong><small>暂扣1%中介费＋12万个税</small></div>
+    <div class="metric"><label>卖房资金目标</label><strong>不垫旧贷</strong><small>先确认银行路径，再写入合同</small></div>
+  </div>
+</section>
+
+<div class="controls">
+  <label class="control">正式接受报价日（T日）<input id="dealDate" type="date" value="2026-09-07"></label>
+  <label class="control">预计成交价（万元）<input id="salePrice" type="number" min="700" max="900" step="5" value="840"></label>
+  <div class="tabs" aria-label="贷款处理路径"><button class="active" data-mode="mortgage">首选｜带押过户</button><button data-mode="deposit70">方案二｜70万定金结清公积金</button><button data-mode="prepay">方案三｜买方首付款结清全部旧贷</button></div>
+</div>
+
+<section class="board">
+  <div class="board-head"><div><b>日级卖房时间轴｜实际日期横坐标</b><div class="sub" id="pathDesc" style="margin:5px 0 0"></div></div><div class="legend"><span><i class="sell"></i>展示／谈判</span><span><i class="bank"></i>银行／登记</span><span><i class="money"></i>资金动作</span><span><i class="risk"></i>决策／风险</span></div></div>
+  <div class="chart-scroll"><div class="hchart">
+    <div class="haxis"><div class="haxis-name">日期横坐标</div><div class="haxis-line" id="haxis"></div></div>
+    <div class="htrack"><div class="htrack-name">搬空与挂牌<small>2026年8月29日起<br>不受新房节点倒逼</small></div><div class="hrail" id="fixedRail"></div></div>
+    <div class="htrack"><div class="htrack-name" id="pathTitle">成交路径<small>接受报价日可调整<br>事件按真实间隔移动</small></div><div class="hrail" id="dealRail"></div></div>
+  </div></div>
+</section>
+
+<details class="supplement">
+<summary>展开查看：无需提前筹钱的前提、签约文件与合同保护条款</summary>
+<section class="grid">
+  <div class="panel">
+    <h2>你不需要提前筹钱的前提</h2>
+    <div class="notice" id="cashRule"></div>
+    <div class="notice warn" style="margin-top:12px"><b>不要先自行提前还贷再找买家。</b><br>在没有正式合同、银行确认和付款保障之前，自筹270万元只会增加资金成本，并不会提高房屋成交概率。</div>
+  </div>
+  <div class="panel">
+    <h2>签约前准备文件</h2>
+    <div class="checklist">
+      <div class="check"><b>产权与身份</b><small>产证、产权人身份证、婚姻材料及共有权人意见。</small></div>
+      <div class="check"><b>贷款信息</b><small>贷款合同、贷款银行、余额、还款账号、提前结清试算。</small></div>
+      <div class="check"><b>房屋状态</b><small>户口、租赁、抵押、物业水电及附送物品清单。</small></div>
+      <div class="check"><b>收款账户</b><small>产权人本人账户；大额付款优先资金监管或银行闭环。</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="panel">
+  <h2>买卖合同必须写清楚</h2>
+  <div class="contract">
+    <div class="clause">成交总价、每一笔付款金额、具体日期、资金进入哪个账户以及逾期责任。</div>
+    <div class="clause">现有约270万元抵押贷款采用带押过户，还是由买方第几笔首付款专项结清；不能只写“配合处理”。</div>
+    <div class="clause">买方贷款额度不足或审批失败时，差额由谁、在几日内补足；不能把全部融资风险留给卖方。</div>
+    <div class="clause">过户、尾款释放、交房、物业水电结算和户口迁出的先后关系；交房钥匙不应早于合同约定的安全收款节点。</div>
+    <div class="clause">定金和违约金条款对等；任何价格调整、佣金和补充约定均形成书面文本。</div>
+  </div>
+</section>
+</details>
+
+<footer>规划口径：当前日期2026年8月28日；锦绣江南成交价默认840万元、旧贷款余额270万元、卖方中介费1%、个税暂留12万元。实际提前还款日、结清金额、带押过户可行性、买方贷款审批和资金释放时间，以原贷款银行、买方银行、交易中心及正式合同为准。上海已存在带押过户登记路径；银行是否受理及具体闭环流程仍需逐笔确认。</footer>
+</main>
+<script>
+const DAY=86400000;
+const fmt=d=>new Intl.DateTimeFormat('zh-CN',{month:'2-digit',day:'2-digit',weekday:'short'}).format(d).replaceAll('/','.');
+const add=(d,n)=>new Date(d.getTime()+n*DAY);
+const fixed=[
+ ['2026-08-29','搬空＋保洁＋更新挂牌','8月29日至9月2日完成搬家、保洁、钥匙交接、空房拍摄及宣传更新。'],
+ ['2026-09-13','两周带看复盘','检查带看、二看、真实报价及与301的竞争情况。'],
+ ['2026-09-27','四周策略复盘','区分曝光不足、展示问题和价格问题，不因单次口头低价连续让价。'],
+ ['2026-10-31','出售／出租决策','未达到可接受价格则考虑继续出售或转租。'],
+ ['2026-12-01','独家协议到期','复核是否续约、开放其他渠道或正式转租。']
+];
+const paths={
+ mortgage:{title:'第二阶段｜成交路径：带押过户',desc:'首选方案。旧抵押不要求你先拿现金结清，由原贷款银行、买方贷款银行与登记流程形成闭环；预计T日起约35—50天完成主要回款。',rule:'<b>带押过户：</b>签约前取得原贷款银行明确确认，并让买方贷款银行接受该路径。旧贷约270万元从交易资金中直接清偿，剩余款项再释放给你。',events:[
+  [0,'接受有效报价','核实买方身份、购房资格、首付来源、贷款比例及征信；只接受有付款能力的报价。'],
+  [1,'产权与贷款预核','中介调取产权、抵押信息；向原贷款银行查询带押过户受理条件和结清试算。'],
+  [3,'谈妥完整交易条件','同时谈价格、定金、贷款失败责任、过户日、尾款与交房，不只谈总价。'],
+  [5,'签约／网签','合同明确“带押过户”路径、各笔款项用途、监管方式及银行不受理时的替代方案。'],
+  [6,'买方提交贷款','买方一次性提交收入、征信、资格和房屋材料；避免补件拖延。'],
+  [10,'评估与银行联审','原抵押银行、买方银行确认债权清偿与新抵押衔接。'],
+  [20,'贷款审批目标','常见约2—4周；审批结果未明确前不提前交房。'],
+  [28,'预约转移登记','银行文件、税费、网签和产权材料齐全后预约。'],
+  [35,'带押过户／抵押并办','按银行与交易中心安排办理；登记系统会通知抵押权人。'],
+  [42,'旧贷清偿＋余款释放','约270万元归还原贷款，剩余受监管房款按约定释放。'],
+  [48,'结清尾款与交房','确认全部应收款、物业水电和物品清单后交房并留存签收。']
+ ]},
+ deposit70:{title:'第二阶段｜成交路径：70万定金先结清公积金',desc:'中介提出的可行备选：买方支付70万元后，专项用于结清公积金贷款。关键是剩余约200万元商贷仍须另行安排带押过户或后续首付款结清；预计T日起约45—60天。',rule:'<b>70万元定金路径：</b>先以银行正式结清试算确认公积金贷款本息不超过70万元。70万元必须在正式书面协议中明确为总房款的一部分，并写清付款、结清失败、买方违约及退款责任。剩余商贷不能留白。',events:[
+  [0,'接受完整条件报价','不仅确认价格，还要确认买方70万元资金已到位，以及剩余首付和贷款来源。'],
+  [1,'分别取得两类贷款试算','确认公积金贷款准确结清额、商贷余额、各自受托银行及抵押登记状态。'],
+  [3,'确定剩余商贷路径','约200万元商贷选择带押过户，或由买方下一笔首付款结清；先获银行认可。'],
+  [5,'签正式协议／网签','70万元明确计入成交总价，专项用于结清公积金贷款；写清失败、违约、退款与替代路径。'],
+  [6,'70万元按约支付','优先采用银行认可的监管或闭环支付；卖方出具收款凭证，双方留存流水。'],
+  [7,'预约公积金提前结清','通过受托机构要求的渠道预约，确认具体扣款日期及当期利息。'],
+  [12,'还款账户足额确认','70万元不足时不能默认由你补差额；应由合同约定的补足方处理。'],
+  [14,'结清公积金贷款','完成扣款并取得结清证明，核实对应抵押是否为独立或共同抵押。'],
+  [18,'处理剩余商贷','按已确认的带押过户或下一笔买方首付款路径继续，不等到过户前才讨论。'],
+  [25,'买方贷款审批目标','核实批准金额、放款条件及差额补足能力。'],
+  [35,'抵押衔接／注销准备','确保公积金与商贷对应的抵押登记均满足转移条件。'],
+  [42,'预约并办理过户','核税、付款、登记材料和银行文件全部齐备后办理。'],
+  [50,'余款释放','扣除剩余旧贷后，监管资金或银行贷款按约释放给卖方。'],
+  [56,'全部收款后交房','确认总房款、物业水电和交接清单后交付。']
+ ]},
+ prepay:{title:'第二阶段｜成交路径：买方首付款先结清全部旧贷',desc:'银行不支持带押过户时使用。你仍不垫资，但买方必须在过户前支付足以覆盖结清金额的自有资金；预计T日起约45—65天。',rule:'<b>首付款结清全部旧贷：</b>买方过户前支付的可用资金至少覆盖银行结清试算。按余额270万元估算，合同宜预留约275万元；如果买方首付不足，必须调整付款结构或放弃该路径。',events:[
+  [0,'接受有效报价','先确认买方实际自有资金，不把“获批贷款”误当作过户前可用的还贷现金。'],
+  [1,'申请结清试算','向原贷款银行／公积金贷款受托机构确认余额、利息、预约方式和扣款日。'],
+  [3,'设计付款结构','买方过户前可用首付款应覆盖约275万元；明确是进入还款账户、监管账户还是银行闭环。'],
+  [5,'签约／网签','写明首付款到账日、专项结清用途、贷款审批失败责任和解除／违约规则。'],
+  [6,'买方提交贷款','贷款审批与卖方结清预约并行，减少等待。'],
+  [10,'预约提前结清','通过银行或“随申办—公积金贷款提前还款预约”等渠道办理，以受托机构要求为准。'],
+  [22,'买方贷款审批目标','取得正式审批结果后，再进入大额首付款和结清阶段。'],
+  [25,'买方支付结清款','按合同和银行认可路径支付；不要用来源不明的过桥资金。'],
+  [27,'还款账户资金确认','约定扣款日前存入足额本金与利息，保留银行回单。'],
+  [30,'提前结清旧贷','完成扣款，取得贷款结清证明。'],
+  [34,'办理抵押注销','确认登记状态已满足过户条件。'],
+  [41,'核税／预约过户','材料齐全后办理转移登记。'],
+  [50,'监管尾款／贷款释放','产权转移后按合同和银行条件释放余款。'],
+  [56,'全部收款后交房','完成物业、水电、物品和钥匙交接。']
+ ]}
+};
+let mode='mortgage';
+let rangeStart,rangeEnd;
+const pos=d=>Math.max(0,Math.min(100,(d-rangeStart)/(rangeEnd-rangeStart)*100));
+function axisRender(){const a=document.querySelector('#haxis');a.innerHTML='';let d=new Date(rangeStart);d.setHours(12);let cursor=new Date(d);while(cursor<=rangeEnd){const isMonth=cursor.getDate()<=7;const el=document.createElement('div');el.className='tick'+(isMonth?' month-start':'');el.style.left=pos(cursor)+'%';el.innerHTML=`${cursor.getMonth()+1}月${cursor.getDate()}日${isMonth?'<br><small>月初</small>':''}`;a.appendChild(el);cursor=add(cursor,7)}}
+function horizontalEvents(items,rail,typeFn,minHeight=180){const railWidth=Math.max(rail.clientWidth,420),cardWidth=Math.max(94,Math.min(116,innerWidth*.072)),gap=(cardWidth+7)/railWidth*100,laneEnds=[],placed=[];items.forEach((x,i)=>{const raw=pos(x.date),edge=cardWidth/railWidth*50+.5,p=Math.max(edge,Math.min(100-edge,raw));let lane=laneEnds.findIndex(v=>p-v>=gap);if(lane<0){lane=laneEnds.length;laneEnds.push(-99)}laneEnds[lane]=p;placed.push({x,i,p,lane})});const height=Math.max(minHeight,42+laneEnds.length*58);rail.style.minHeight=height+'px';rail.parentElement.style.minHeight=height+'px';rail.innerHTML=placed.map(o=>{const {x,i,p,lane}=o,top=7+lane*58,cls=typeFn(x,i),pinTop=height-24-top;return `<div class="hevent ${cls}" style="left:${p}%;top:${top}px"><i class="hpin" style="top:${pinTop}px"></i><div class="hevent-card" title="${x.desc}"><span>${fmt(x.date)}${x.offset!==undefined?` · T+${x.offset}日`:''}</span><b>${x.title}</b><p>${x.desc}</p></div></div>`}).join('')}
+function render(){
+ const base=new Date(document.querySelector('#dealDate').value+'T12:00:00');
+ const p=paths[mode]; document.querySelector('#pathTitle').childNodes[0].nodeValue=p.title.replace('第二阶段｜','');document.querySelector('#pathDesc').textContent=p.desc;document.querySelector('#cashRule').innerHTML=p.rule;
+ const fixedItems=fixed.map(x=>({date:new Date(x[0]+'T12:00:00'),title:x[1],desc:x[2]}));const dealItems=p.events.map(x=>({date:add(base,x[0]),offset:x[0],title:x[1],desc:x[2]}));rangeStart=new Date('2026-08-29T12:00:00');const naturalEnd=add(base,Math.max(...p.events.map(x=>x[0]))+7);rangeEnd=new Date(Math.max(new Date('2026-12-01T12:00:00'),naturalEnd));axisRender();horizontalEvents(fixedItems,document.querySelector('#fixedRail'),(x,i)=>i===4?'risk':'sell',180);horizontalEvents(dealItems,document.querySelector('#dealRail'),(x,i)=>/支付|清偿|结清|释放|收款/.test(x.title)?'money':i===0?'risk':'bank');
+ const price=Number(document.querySelector('#salePrice').value)||840;document.querySelector('#priceOut').textContent=price.toFixed(0)+'万';document.querySelector('#netOut').textContent=(price*.99-282).toFixed(1)+'万';
+}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.remove('active'));b.classList.add('active');mode=b.dataset.mode;render()});
+document.querySelector('#dealDate').onchange=render;document.querySelector('#salePrice').oninput=render;render();
+</script></body></html>
